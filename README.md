@@ -1,10 +1,23 @@
 # 3D ULPIN Generation & Vertical Property Mapping System
 
+![3Avastha landing page](docs/images/landing.jpg)
+
 ## Phase 1 — CesiumJS Visualization · Architecture & Certificates
 
 A standalone **React + Vite + CesiumJS** cadastral digital twin around fictional Bengaluru coordinates. This edition adds twelve distinct architectural properties, locally bundled GLB models and materials, smooth orbit controls, and downloadable property certificates with QR verification. The existing parcel/building/floor/unit hierarchy and interactive controls remain in place.
 
 **DEMO DATA — Not official government land or ULPIN records.** Every cadastral boundary, building, name, ULPIN, unit, certificate and underground asset is fictional. Record consistency checks do not establish legal ownership, registration or survey accuracy. No backend is required.
+
+## Screenshots
+
+### 3D cadastral map
+![3D map view with Tower A, unit labels and air rights](docs/images/map-view.jpg)
+
+### Exploded floors
+![Tower A separated into its individual floors](docs/images/exploded-floors.jpg)
+
+### Underground infrastructure
+![Underground view with utility lines and asset labels](docs/images/underground.jpg)
 
 ## Setup
 
